@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <a name="up"> </a>
+    <title>Психология - Главная</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="./index.css">
+
+    <style>
+        .nav-link.active {
+            font-weight: bold;
+            background-color: #e9ecef;
+        }
+
+        .section-highlight {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ad7ed9;
+        }
+
+        .graphic-link {
+            transition: transform 0.3s ease;
+        }
+
+        .graphic-link:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+        <header class="card card-header" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(header.jpg);">
+            <div class="card-body">
+                <h3 class="card-title text-center" style="color: white;
+                text-shadow: -1px -1px 0 gray, 1px -1px 0 gray, -1px 1px 0 gray, 1px 1px 0 gray;">
+                    Психология
+                </h3>
+            </div>
+        </header>
+
+        <div class="card">
+            <div class="card-body">
+                <ul class="nav nav-tabs">
+                    <li class="nav-item"> <a class="nav-link active" href="./index.html">Начальная страница</a> </li>
+                    <li class="nav-item"> <a class="nav-link" href="./books.html">Книги</a></li>
+                    <li class="nav-item"> <a class="nav-link" href="./anketa.html">Регистрация на мероприятие</a></li>
+                </ul>
+            </div>
+
+            <div class="card-body">
+                <!-- Навигация внутри страницы -->
+                <div class="d-flex justify-content-center mb-4">
+                    <div class="btn-group" role="group">
+                        <a class="btn btn-outline-primary" href="#section_1">Отрасли психологии</a>
+                        <a class="btn btn-outline-primary" href="#section_2">Отечественная психология</a>
+                        <a class="btn btn-outline-primary" href="#section_3">Другие известные психологи</a>
+                    </div>
+                </div>
+
+                <h5 class="card-title text-center" id="top_of_page">Начальная страница</h5>
+
+                <!-- Графическая гиперссылка -->
+                <div class="text-center mb-4">
+                    <a href="#wundt" class="graphic-link">
+                        <img src="psy.jpg" alt="Психология" class="img-fluid" style="max-height: 100px;">
+                        <div class="mt-2">
+                            <small class="text-muted">Нажмите, чтобы узнать больше</small>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Раздел 1 -->
+                <div class="section-highlight" id="section_1">
+                    <h6 class="card-subtitle mb-3">Отрасли психологии</h6>
+                    <p class="card-text">
+                        <ul>
+
+                    <li>Фундаментальные отрасли</li>
+                    <ul>
+                        <li>Общая психология</li>
+                        <li>Когнитивная психология</li>
+                        <li>Возрастная психология</li>
+                        <li>Дифференциальная психология</li>
+                    </ul>
+                    <br>
+
+                    <li>Прикладные отрасли</li>
+                    <ul>
+                        <li>Клиническая психология</li>
+                        <li>Социальная психология</li>
+                        <li>Организационная психология</li>
+                        <li>Педагогическая психология</li>
+                        <li>Спортивная психология</li>
+                        <li>Психология труда</li>
+                        <li>Кризисная психология</li>
+                        <li>Детская психология</li>
+                        <li>Психофизиология</li>
+                        <li>Нейропсихология</li>
+                        <li>Медицинская психология</li>
+                    </ul>
+                </ul>
+                    </p>
+
+                    <div class="text-center mt-3">
+                        <a class="btn btn-sm btn-outline-secondary" href="#top_of_page">к началу страницы</a>
+                    </div>
+                </div>
+
+                <!-- Раздел 2 -->
+                <div class="section-highlight mt-4" id="section_2">
+                    <h6 class="card-subtitle mb-3">Отечественная психология</h6>
+                    <img src="vygotskiy.jpg" alt="Выготский" class="img-fluid rounded" style="max-height: 200px;">
+
+                    <figcaption><strong>Лев Семенович Выготский</strong><br>1896-1934<br><br>
+        Cоветский психолог, педагог и педолог. Известен как автор культурно-исторической теории в психологии, основатель социального конструктивизма и современной коррекционной педагогики.</figcaption>
+                    <br>
+                    <img src="luria.jpg" alt="Лурия" class="img-fluid rounded" style="max-height: 200px;">
+                    <figcaption><strong>Александр Романович Лурия</strong><br>1902-1977<br><br>
+        Советский психолог и врач-невролог, один из основателей нейропсихологии, сотрудник Л. С. Выготского и один из лидеров круга Выготского. Доктор педагогических наук, доктор медицинских наук, профессор, действительный член Академии педагогических наук РСФСР и АПН СССР.</figcaption>
+                    </figure>
+                    <br>
+                    <figure>
+                        <img src="leontiev.jpg" alt="Выготский" class="img-fluid rounded" style="max-height: 200px;">
+                        <figcaption><strong>Алексей Николаевич Леонтьев</strong><br>1903-1979<br><br>
+        Советский психолог, философ, педагог и организатор науки. Создатель теории деятельности. Занимался проблемами общей психологии и методологией психологического исследования. Основатель и первый декан факультета психологии Московского государственного университета им. М.В. Ломоносова.
+                        </figcaption>
+                    </figure>
+
+                    <div class="text-center mt-3">
+                        <a class="btn btn-sm btn-outline-secondary" href="#top_of_page">к началу страницы</a>
+                    </div>
+                </div>
+
+                <!-- Раздел 3 -->
+                <div class="section-highlight mt-4" id="section_3">
+                    <h6 class="card-subtitle mb-3">Другие известные психологи</h6>
+                    <ol>
+                        <p id="other"></p>
+                        <li><strong>Зигмунд Фрейд</strong> — австрийский психолог, психоаналитик, психиатр и невролог. Наиболее известен как основатель психоанализа, который оказал значительное влияние на психологию, медицину, социологию, антропологию, литературу и искусство XX века.</li>
+                        <br>
+                        <li><strong>Курт Левин</strong> — немецкий и американский психолог, чьи идеи оказали большое влияние на американскую социальную психологию и многие другие школы и направления, в том числе на теорию культурного развития Льва Выготского и исследователей «круга Выготского».</li>
+                        <br>
+                        <li><strong>Блюма Вульфовна Зейгарник</strong> — советский психолог, основательница советской патопсихологии. Наиболее известна тем, что изучала психологический эффект, заключающийся в том, что человек лучше запоминает прерванные действия, чем завершённые. Впоследствии этот феномен был назван "эффектом Зейгарник".</li>
+                        <br>
+                        <li><strong>Карл Густав Юнг</strong> — швейцарский психолог и психиатр, философ и культуролог, педагог, основоположник аналитической психологии.</li>
+                        <br>
+                        <li><strong>Карен Хорни</strong> — американский психоаналитик и психолог, одна из ключевых фигур неофрейдизма. Акцентировала значение воздействия окружающей социальной среды на формирование личности.</li>
+                    </ol>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a class="btn btn-sm btn-outline-secondary" href="#top_of_page">к началу страницы</a>
+            </div>
+        </div>
+
+                <!-- Изображение с комментарием -->
+                <div class="text-center mt-5" id="wundt">
+                    <img src="laboratory.jpg" alt="Лаборатория Вундта" class="img-fluid rounded" style="max-height: 300px;">
+                    <div class="mt-2"><br>
+                        <small class="text-muted">Психология зародилась как наука, когда Вильгельм Вундт в 1879 году<br> основал первую в мире
+                            лабораторию экспериментальной психологии в Лейпциге.<br><br>
+                            </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="card card-footer">
+            <div class="card-body text-center">
+                <p>© Психология - образовательный сайт</p>
+            </div>
+        </footer>
+    </div>
+<script crossorigin="anonymous" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+        // Выделение активного раздела
+        document.addEventListener('DOMContentLoaded', function () {
+            const sections = document.querySelectorAll('.section-highlight');
+            const navLinks = document.querySelectorAll('.btn-group .btn');
+
+            window.addEventListener('scroll', function () {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= (sectionTop - 100)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === '#' + current) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
